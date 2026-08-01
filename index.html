@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Linguistic Journey - สุพศิน นิยมกุล | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blueprint: {
+                            DEFAULT: '#1b2a4a', // Blueprint Blue
+                            dark: '#0f172a',
+                            light: '#2a4373',
+                        },
+                        concrete: {
+                            DEFAULT: '#64748b', // Concrete Grey
+                            light: '#f1f5f9',
+                            dark: '#334155',
+                        },
+                        safety: {
+                            DEFAULT: '#f97316', // Safety Orange (Accent Color)
+                            hover: '#ea580c',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Prompt', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts: Prompt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Prompt', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-safety selection:text-white">
+
+    <!-- ==========================================
+         4.1 Header & Navigation (แถบเมนูด้านบน)
+         ========================================== -->
+    <header class="sticky top-0 z-50 bg-blueprint/95 backdrop-blur-md text-white shadow-lg transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo / Initials -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-safety text-white flex items-center justify-center font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+                        SN
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-lg tracking-wide text-white group-hover:text-safety transition-colors">สุพศิน นิยมกุล</span>
+                        <span class="text-xs text-slate-300 font-light">My Linguistic Journey</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                    <a href="#about" class="text-slate-200 hover:text-safety transition-colors py-2">แนะนำตัว</a>
+                    <a href="#skills" class="text-slate-200 hover:text-safety transition-colors py-2">ทักษะ</a>
+                    <a href="#projects" class="text-slate-200 hover:text-safety transition-colors py-2">ผลงานและกิจกรรม</a>
+                    <a href="#contact" class="bg-safety hover:bg-safety-hover text-white px-5 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg">
+                        ติดต่อ
+                    </a>
+                </nav>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" type="button" class="text-slate-200 hover:text-white p-2 focus:outline-none" aria-label="Toggle Menu">
+                        <i id="menu-icon-open" class="fa-solid fa-bars text-2xl"></i>
+                        <i id="menu-icon-close" class="fa-solid fa-xmark text-2xl hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blueprint-dark border-t border-slate-700/50">
+            <div class="px-4 pt-3 pb-6 space-y-2 text-base font-medium">
+                <a href="#about" class="mobile-link block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800 hover:text-safety">แนะนำตัว</a>
+                <a href="#skills" class="mobile-link block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800 hover:text-safety">ทักษะ</a>
+                <a href="#projects" class="mobile-link block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800 hover:text-safety">ผลงานและกิจกรรม</a>
+                <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-md bg-safety text-white text-center font-medium mt-4">ติดต่อ</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+         4.2 Hero Section (ส่วนต้อนรับ)
+         ========================================== -->
+    <section id="hero" class="relative bg-blueprint min-h-[calc(100vh-80px)] flex items-center justify-center overflow-hidden py-16">
+        <!-- Background Overlay Image -->
+        <div class="absolute inset-0 z-0 opacity-20 bg-cover bg-center" style="background-image: url('https://placehold.co/1920x1080/1b2a4a/ffffff?text=Humanities+%26+Languages+Background');"></div>
+        
+        <!-- Decorative Grid Lines -->
+        <div class="absolute inset-0 z-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <div class="inline-flex items-center space-x-2 bg-slate-800/80 border border-slate-600 px-4 py-2 rounded-full text-xs sm:text-sm font-medium mb-6 text-slate-200 backdrop-blur-sm">
+                <span class="w-2 h-2 rounded-full bg-safety animate-pulse"></span>
+                <span>ผู้สมัครเข้าศึกษาต่อชั้น ม.4 แผนการเรียนภาษาต่างประเทศที่ 3</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-4 text-white">
+                เด็กชายสุพศิน นิยมกุล
+            </h1>
+
+            <p class="text-xl sm:text-3xl font-light text-slate-300 italic mb-8 tracking-wide">
+                "Connecting Cultures, Bridging Minds"
+            </p>
+
+            <p class="max-w-2xl mx-auto text-slate-300 text-sm sm:text-base font-normal leading-relaxed mb-10">
+                ยินดีต้อนรับสู่พอร์ตโฟลิโอออนไลน์ นำเสนอการเดินทาง ความหลงใหลในภาษา วัฒนธรรมมนุษยศาสตร์ และศักยภาพเพื่อการเรียนรู้ในระดับชั้นมัธยมศึกษาปีที่ 4
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-safety hover:bg-safety-hover text-white font-semibold rounded-lg shadow-lg hover:shadow-orange-500/30 transition-all text-base group">
+                    <span>ดูผลงานของผม</span>
+                    <i class="fa-solid fa-arrow-down ml-2 group-hover:translate-y-1 transition-transform"></i>
+                </a>
+                <a href="#about" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-slate-800/80 hover:bg-slate-700 text-slate-200 font-semibold rounded-lg border border-slate-600 transition-all text-base">
+                    รู้จักตัวตนของผม
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         4.3 About Me (แนะนำตัว)
+         ========================================== -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-blueprint mb-3">แนะนำตัว (About Me)</h2>
+                <div class="w-16 h-1 bg-safety mx-auto rounded-full"></div>
+            </div>
+
+            <!-- 2-Column Layout on Desktop -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative group">
+                        <div class="absolute -inset-2 bg-gradient-to-r from-blueprint to-safety rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-300"></div>
+                        <img src="https://placehold.co/500x600/1b2a4a/ffffff?text=Suphasin+Niyomkul" alt="เด็กชายสุพศิน นิยมกุล" class="relative rounded-2xl shadow-xl object-cover w-full max-w-md border-4 border-white">
+                        
+                        <div class="absolute -bottom-4 -right-4 bg-blueprint text-white p-4 rounded-xl shadow-lg border border-slate-700 hidden sm:block">
+                            <p class="text-xs text-slate-300">ระดับการศึกษาปัจจุบัน</p>
+                            <p class="text-sm font-bold text-safety">นักเรียนชั้นมัธยมศึกษาปีที่ 3</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6 text-slate-600">
+                    <div class="inline-block px-3 py-1 bg-slate-100 border border-slate-200 text-blueprint font-semibold rounded text-sm">
+                        ความมุ่งมั่น & แรงบันดาลใจ
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 leading-snug">
+                        ก้าวสู่การเป็นผู้สื่อสารข้ามวัฒนธรรมด้วยความเข้าใจมนุษย์อย่างแท้จริง
+                    </h3>
+                    <p class="leading-relaxed">
+                        สวัสดีครับ ผม <strong>เด็กชายสุพศิน นิยมกุล</strong> กำลังศึกษาอยู่ชั้นมัธยมศึกษาปีที่ 3 มีความสนใจและความหลงใหลอย่างลึกซึ้งในด้าน <strong>ภาษาศาสตร์ วรรณกรรม และการสื่อสารข้ามวัฒนธรรม</strong> ผมเชื่อว่าภาษาไม่ได้เป็นเพียงเครื่องมือในการสื่อสาร แต่เป็นหน้าต่างที่เปิดออกสู่ความคิด โครงสร้างสังคม และคุณค่าของมนุษย์ในแต่ละพื้นที่
+                    </p>
+                    <p class="leading-relaxed">
+                        การลงสมัครเรียนต่อใน <strong>แผนการเรียนภาษาต่างประเทศที่ 3 (เน้นมนุษยศาสตร์และภาษา)</strong> คือก้าวสำคัญที่ผมตั้งใจจะใช้พัฒนาศักยภาพด้านทักษะภาษา การคิดเชิงวิพากษ์ (Critical Thinking) และความเข้าใจในความหลากหลายทางวัฒนธรรม (Cultural Intelligence) เพื่อเตรียมความพร้อมสู่การศึกษาต่อและการทำงานในระดับสากลในอนาคต
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="bg-concrete-light p-4 rounded-lg border-l-4 border-blueprint">
+                            <span class="block text-xs text-slate-500 uppercase font-bold tracking-wider">เป้าหมายระยะยาว</span>
+                            <span class="text-sm font-semibold text-slate-800">ผู้เชี่ยวชาญด้านภาษา / นักการทูต / นักสื่อสารมวลชนสากล</span>
+                        </div>
+                        <div class="bg-concrete-light p-4 rounded-lg border-l-4 border-safety">
+                            <span class="block text-xs text-slate-500 uppercase font-bold tracking-wider">คติประจำใจ</span>
+                            <span class="text-sm font-semibold text-slate-800">"Languages transform perspectives; cultures connect hearts."</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         4.4 Skills (ทักษะและความสามารถ)
+         ========================================== -->
+    <section id="skills" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-blueprint mb-3">ทักษะและความสามารถ (Skills)</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">การบูรณาการระหว่างทักษะทางวิชาการ ทักษะการปฏิบัติงานจริง และทักษะทางสังคม</p>
+                <div class="w-16 h-1 bg-safety mx-auto rounded-full mt-3"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Category 1: Academic Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-blueprint/10 text-blueprint rounded-xl flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blueprint mb-6">วิชาการ (Academic)</h3>
+                        
+                        <div class="space-y-5">
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1">
+                                    <span class="text-slate-700">ภาษาอังกฤษขั้นสูง (Advanced English)</span>
+                                    <span class="text-blueprint font-bold">85%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2.5">
+                                    <div class="bg-blueprint h-2.5 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1">
+                                    <span class="text-slate-700">ภาษาต่างประเทศที่ 3 (Target Language)</span>
+                                    <span class="text-blueprint font-bold">70%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2.5">
+                                    <div class="bg-blueprint h-2.5 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1">
+                                    <span class="text-slate-700">วัฒนธรรมและสังคมศาสตร์</span>
+                                    <span class="text-blueprint font-bold">80%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2.5">
+                                    <div class="bg-blueprint h-2.5 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: Practical Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-safety/10 text-safety rounded-xl flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blueprint mb-6">ปฏิบัติการ (Practical)</h3>
+                        
+                        <div class="space-y-5">
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1">
+                                    <span class="text-slate-700">การสื่อสารและการนำเสนอ (Public Speaking)</span>
+                                    <span class="text-safety font-bold">90%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2.5">
+                                    <div class="bg-safety h-2.5 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1">
+                                    <span class="text-slate-700">การสร้างคอนเทนต์ดิจิทัล (Canva / CapCut)</span>
+                                    <span class="text-safety font-bold">85%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2.5">
+                                    <div class="bg-safety h-2.5 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1">
+                                    <span class="text-slate-700">การรวบรวมและสรุปข้อมูล (Research)</span>
+                                    <span class="text-safety font-bold">75%</span>
+                                </div>
+                                <div class="w-full bg-slate-200 rounded-full h-2.5">
+                                    <div class="bg-safety h-2.5 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 3: Soft Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-slate-100 text-slate-700 rounded-xl flex items-center justify-center text-2xl mb-6">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blueprint mb-6">Soft Skills</h3>
+                        
+                        <div class="space-y-3">
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-100">
+                                <h4 class="font-semibold text-slate-800 text-sm">Cultural Intelligence (CQ)</h4>
+                                <p class="text-xs text-slate-500 mt-1">ความเข้าใจและยอมรับในความแตกต่างทางวัฒนธรรม</p>
+                            </div>
+
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-100">
+                                <h4 class="font-semibold text-slate-800 text-sm">Critical Thinking & Analysis</h4>
+                                <p class="text-xs text-slate-500 mt-1">การคิดเชิงวิพากษ์และการวิเคราะห์พฤติกรรมมนุษย์</p>
+                            </div>
+
+                            <div class="p-3 bg-slate-50 rounded-lg border border-slate-100">
+                                <h4 class="font-semibold text-slate-800 text-sm">Active Listening & Adaptability</h4>
+                                <p class="text-xs text-slate-500 mt-1">การฟังอย่างใส่ใจและการปรับตัวเข้ากับสิ่งแวดล้อมใหม่</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         4.5 Projects / Activities (ผลงานและกิจกรรม 10 ตัวอย่าง)
+         ========================================== -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-blueprint mb-3">ผลงานและกิจกรรม (Projects & Activities)</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">รวบรวม 10 ผลงานที่สะท้อนถึงทักษะและความมุ่งมั่นในด้านมนุษยศาสตร์</p>
+                <div class="w-16 h-1 bg-safety mx-auto rounded-full mt-3"></div>
+            </div>
+
+            <!-- Card Grid Layout (1 Column Mobile, 3 Columns Desktop) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project 1 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+1:+Board+Game" alt="บอร์ดเกมเรียนภาษา" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">การเรียนรู้</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">บอร์ดเกมเพื่อการเรียนรู้คำศัพท์ภาษาอังกฤษ</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">ออกแบบและผลิตบอร์ดเกมจำลองสถานการณ์เพื่อช่วยเพื่อนในชั้นเรียนฝึกฝนคำศัพท์กริยาและสำนวนภาษาอังกฤษในชีวิตประจำวัน</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: ออกแบบกติกา & เนื้อหาภาษา</div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+2:+Infographics" alt="สรุปวัฒนธรรม" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">สื่อดิจิทัล</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">ชุดอินโฟกราฟิกสรุปประวัติศาสตร์และวัฒนธรรม</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">สร้างสรรค์ชุดภาพสื่อความรู้ผ่าน Canva เพื่อนำเสนอประวัติศาสตร์และเทศกาลสำคัญของประเทศเจ้าของภาษาต่างประเทศที่ 3</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: ค้นคว้าข้อมูล & กราฟิกดีไซน์</div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+3:+Video+CapCut" alt="คลิปวิดีโอCapCut" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-safety text-white text-xs px-2.5 py-1 rounded-full font-medium">วิดีโอคอนเทนต์</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">คลิปสั้นแนะนำวัฒนธรรมอาหารและภาษา</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">ผลิตวิดีโอสั้นด้วย CapCut ความยาว 3 นาที ถ่ายทอดเรื่องราวการเปรียบเทียบคำศัพท์เกี่ยวกับอาหารระหว่างภาษาไทยและภาษาเป้าหมาย</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: เขียนบท & ตัดต่อวิดีโอ</div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+4:+Literature" alt="วิเคราะห์วรรณกรรม" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">วิชาการ</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">โครงงานวิเคราะห์วรรณกรรมเยาวชนแปล</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">วิเคราะห์เปรียบเทียบการแปลความหมายและบริบททางวัฒนธรรมจากหนังสือวรรณกรรมเยาวชนต้นฉบับภาษาอังกฤษและฉบับแปลไทย</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: ผู้จัดทำโครงงานหลัก</div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+5:+Storybook" alt="หนังสือนิทานสองภาษา" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">งานสร้างสรรค์</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">หนังสือนิทานสองภาษาสำหรับเด็ก (Bilingual Book)</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">แต่งเรื่องและจัดทำเล่มหนังสือนิทานสั้นสองภาษา (ไทย-อังกฤษ) เพื่อใช้อ่านให้น้องๆ ในกิจกรรมจิตอาสาโรงเรียน</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: แต่งเรื่อง & เรียบเรียงภาษา</div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+6:+Speech" alt="การพูดสุนทรพจน์" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-safety text-white text-xs px-2.5 py-1 rounded-full font-medium">กิจกรรม</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">การเข้าร่วมแข่งขันกล่าวสุนทรพจน์ภาษาอังกฤษ</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">ตัวแทนระดับชั้นในการแข่งสุนทรพจน์หัวข้อ "Diversity & Global Citizenship" ได้รับรางวัลชมเชยระดับโรงเรียน</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: เขียนบทสุนทรพจน์ & ตัวแทนพูด</div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+7:+Podcast" alt="พอดแคสต์เรียนภาษา" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-safety text-white text-xs px-2.5 py-1 rounded-full font-medium">สื่อดิจิทัล</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">พอดแคสต์ทดลอง "Language & Life" EP.1</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">อัดเสียงพอดแคสต์ความยาว 10 นาที พูดคุยในประเด็น "เทคนิคการจำคำศัพท์ภาษาต่างประเทศให้ได้ผลโดยไม่ต้องท่องจำ"</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: ผู้ดำเนินรายการ & ดำเนินการอัดเสียง</div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+8:+Web+Portfolio" alt="เว็บไซต์พอร์ตโฟลิโอ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">เทคโนโลยี</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">เว็บไซต์ My Linguistic Journey Web Portfolio</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">พัฒนาเว็บไซต์หน้าเดียว (One-Page Website) ด้วย HTML5, Tailwind CSS และ JavaScript เพื่อนำเสนอผลงานสำหรับการยื่นสมัคร ม.4</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: ออกแบบ UI & พัฒนา Front-end</div>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+9:+Club+Event" alt="กิจกรรมชมรมภาษา" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">กิจกรรม</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">กิจกรรมแลกเปลี่ยนภาษาและวัฒนธรรมชมรม</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">ร่วมเป็นสต๊าฟจัดกิจกรรม Language Exchange ในโรงเรียน เพื่อเปิดโอกาสให้รุ่นน้องได้ฝึกพูดภาษาอังกฤษกับเจ้าของภาษา</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: ฝ่ายประสานงาน & ดำเนินกิจกรรม</div>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://placehold.co/600x400/1b2a4a/ffffff?text=Project+10:+Flashcards" alt="บัตรคำศัพท์ออนไลน์" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <span class="absolute top-3 right-3 bg-blueprint text-white text-xs px-2.5 py-1 rounded-full font-medium">การเรียนรู้</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 group-hover:text-safety transition-colors">ชุดบัตรคำศัพท์ออนไลน์ (Interactive Flashcards)</h3>
+                            <p class="text-slate-600 text-sm line-clamp-3 mb-4">รวบรวมและรังสรรค์ชุดคำศัพท์พร้อมประโยคตัวอย่างสำหรับการเตรียมสอบวัดระดับภาษา จำนวนกว่า 300 คำ แจกจ่ายให้เพื่อนๆ</p>
+                        </div>
+                        <div class="text-xs text-slate-400 font-medium">หน้าที่: รวบรวม & จัดทำสื่อออนไลน์</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         4.6 Contact & Footer (การติดต่อและส่วนท้าย)
+         ========================================== -->
+    <footer id="contact" class="bg-blueprint-dark text-white pt-16 pb-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Col 1: Bio / Brand -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-lg bg-safety text-white flex items-center justify-center font-bold text-xl">
+                            SN
+                        </div>
+                        <span class="font-bold text-xl text-white">เด็กชายสุพศิน นิยมกุล</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed max-w-md">
+                        มุ่งมั่นเข้าศึกษาต่อชั้น ม.4 แผนการเรียนภาษาต่างประเทศที่ 3 พร้อมเรียนรู้ พัฒนา และเติบโตในสายงานมนุษยศาสตร์อย่างเต็มศักยภาพ
+                    </p>
+                </div>
+
+                <!-- Col 2: Direct Contact Details -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h3 class="text-lg font-semibold text-white mb-4">ช่องทางการติดต่อ</h3>
+                    
+                    <div class="flex items-center space-x-3 text-slate-300 hover:text-safety transition-colors text-sm">
+                        <i class="fa-solid fa-envelope text-safety w-5"></i>
+                        <a href="mailto:suphasin.niy@pccpl.ac.th">suphasin.niy@pccpl.ac.th</a>
+                    </div>
+
+                    <div class="flex items-center space-x-3 text-slate-300 hover:text-safety transition-colors text-sm">
+                        <i class="fa-solid fa-phone text-safety w-5"></i>
+                        <a href="tel:0948084969">094-808-4969</a>
+                    </div>
+
+                    <div class="flex items-center space-x-3 text-slate-300 text-sm">
+                        <i class="fa-solid fa-location-dot text-safety w-5"></i>
+                        <span>ประเทศไทย</span>
+                    </div>
+                </div>
+
+                <!-- Col 3: Social Media Links -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h3 class="text-lg font-semibold text-white mb-4">โซเชียลมีเดีย</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-slate-800 hover:bg-safety text-slate-300 hover:text-white rounded-lg flex items-center justify-center transition-all">
+                            <i class="fa-brands fa-github text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 hover:bg-safety text-slate-300 hover:text-white rounded-lg flex items-center justify-center transition-all">
+                            <i class="fa-brands fa-linkedin-in text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 hover:bg-safety text-slate-300 hover:text-white rounded-lg flex items-center justify-center transition-all">
+                            <i class="fa-brands fa-facebook-f text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 hover:bg-safety text-slate-300 hover:text-white rounded-lg flex items-center justify-center transition-all">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Note -->
+            <div class="pt-8 text-center text-xs text-slate-500">
+                <p>Copyright © 2026 สุพศิน นิยมกุล. All Rights Reserved. | Created for Grade 10 Admission Portfolio</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ==========================================
+         5. JavaScript Functionality (Vanilla JS)
+         ========================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Mobile Menu Toggle Functionality
+            const menuBtn = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('menu-icon-open');
+            const iconClose = document.getElementById('menu-icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                mobileMenu.classList.toggle('hidden');
+                iconOpen.classList.toggle('hidden');
+                iconClose.classList.toggle('hidden');
+            }
+
+            if (menuBtn) {
+                menuBtn.addEventListener('click', toggleMenu);
+            }
+
+            // Close mobile menu when clicking any menu link
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMenu();
+                    }
+                });
+            });
+
+            // Highlight Active Section in Navbar on Scroll
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    if (pageYOffset >= sectionTop) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('text-safety');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('text-safety');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
